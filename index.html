@@ -8,12 +8,12 @@
 <meta name="theme-color" content="#144202">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('ld')</script>
 <style>
-/* Abril Fatface: a bold fashion-magazine masthead face that stays readable. Nunito Sans: clear, friendly body text. Her logo green plus coral, sunshine and pink. */
+/* Abril Fatface: a bold fashion-DM Serif Display: elegant editorial headings that stay readable. Figtree: clear, friendly body text. Her logo green plus coral, sunshine and pink. */
 :root{--green:#144202;--g2:#2E6B12;--sage:#DDE6D3;--mint:#EEF3E8;--paper:#F8F7F2;--ink:#101A0C;--mute:#5B6455;--line:#E1E6DA;--gold:#B8935A;
---serif:'Abril Fatface',Didot,Georgia,serif;--sans:'Nunito Sans','Helvetica Neue',Arial,sans-serif;--coral:#E8543E;--sun:#F6C445;--pink:#F4B3C8;--sky:#BFE3EA;--ease:cubic-bezier(.22,1,.36,1)}
+--serif:'DM Serif Display',Georgia,serif;--sans:'Figtree','Helvetica Neue',Arial,sans-serif;--coral:#C2185B;--sun:#F6C445;--pink:#F4B3C8;--sky:#BFE3EA;--ease:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -230,7 +230,7 @@ nav.on{background:rgba(248,247,242,.92);backdrop-filter:blur(10px);box-shadow:0 
   <div class="wrap">
     <div class="hd"><div><span class="lbl up">The lookbook</span><h2 class="up">Selected <em>work.</em></h2></div><p class="up">Campaigns, editorials and personal shoots. Tap any story to see how it came together.</p></div>
     <div class="look" id="look"></div>
-    <div class="seeall up" id="seeall"><a class="btn g" href="works.html">See all 15 stories <svg><use href="#arr"/></svg></a><p>Ayra, Converse, Grace Meets Earth, Retrograde, Naomi, Precious and more.</p></div>
+    <div class="seeall up" id="seeall"><a class="btn g" href="works.html">See all 15 stories <svg><use href="#arr"/></svg></a><p>Ayra, Converse, Grace Meets Earth, Retrograde, Nzomi, Precious and more.</p></div>
   </div>
 </section>
 <div class="sv" id="sv" role="dialog" aria-label="Project story">
@@ -311,7 +311,7 @@ nav.on{background:rgba(248,247,242,.92);backdrop-filter:blur(10px);box-shadow:0 
 <!-- ===== KIND WORDS: phones ===== -->
 <style>
 .kind{background:var(--pink);overflow:hidden;position:relative}
-.kind::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--sun);opacity:.5;left:-160px;bottom:-200px}
+.kind::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--sun);opacity:1;left:-160px;bottom:-200px}
 .kind .wrap{position:relative}
 .kind .hd{text-align:center}
 .phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,44px);margin-top:56px;justify-items:center}
@@ -339,7 +339,7 @@ nav.on{background:rgba(248,247,242,.92);backdrop-filter:blur(10px);box-shadow:0 
 @keyframes mshow2{0%,40%{opacity:0;transform:translateY(16px) scale(.9);max-height:0;padding:0 14px}46%,92%{opacity:1;transform:none;max-height:200px;padding:12px 14px}100%{opacity:0;max-height:200px}}
 .ph3:nth-child(2) .dots,.ph3:nth-child(2) .msg{animation-delay:1.5s}.ph3:nth-child(3) .dots,.ph3:nth-child(3) .msg{animation-delay:3s}
 /* themes */
-.t-dm .scr2{background:#0E0E10;color:#fff}.t-dm .av{background:linear-gradient(135deg,#F6C445,#E8543E);color:#fff}.t-dm .msg,.t-dm .dots{background:#26262B;color:#fff}
+.t-dm .scr2{background:#0E0E10;color:#fff}.t-dm .av{background:linear-gradient(135deg,#F4B3C8,#C2185B);color:#fff}.t-dm .msg,.t-dm .dots{background:#26262B;color:#fff}
 .t-wa .scr2{background:#ECE5DA;color:#111}.t-wa .ch{background:#144202;color:#fff}.t-wa .av{background:#F6C445;color:#144202}.t-wa .msg,.t-wa .dots{background:#fff;color:#111}
 .t-x .scr2{background:#FFF8EE;color:#111}.t-x .ch{border-bottom:1px solid #eee}.t-x .av{background:#144202;color:#fff}.t-x .msg,.t-x .dots{background:#F0EBE3;color:#111}
 .ph3 p.lb{margin-top:20px;font:800 .82rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
@@ -496,7 +496,7 @@ p.b,.about p.b,.work .hd p,.svc .hd p,.ct p.b{color:#3E4838;font-size:1.08rem}
 .kw .cr{font:800 .8rem var(--sans);letter-spacing:.08em}
 /* services */
 .gm{border-radius:22px;border-top:0}
-.hg:nth-child(1) .gm{background:#fff}.hg:nth-child(2) .gm{background:var(--sun)}.hg:nth-child(3) .gm{background:var(--pink)}.hg:nth-child(4) .gm{background:var(--sky)}.hg:nth-child(5) .gm{background:#FFE0D6}.hg:nth-child(6) .gm{background:#DFF0CF}
+.hg:nth-child(1) .gm{background:#fff}.hg:nth-child(2) .gm{background:var(--sun)}.hg:nth-child(3) .gm{background:var(--pink)}.hg:nth-child(4) .gm{background:var(--sky)}.hg:nth-child(5) .gm{background:#E6DDF5}.hg:nth-child(6) .gm{background:#DFF0CF}
 .gm .n{font:800 .72rem var(--sans);color:var(--ink);opacity:.6}
 .gm h3{font-size:1.5rem}
 .gm p{color:#2F3A29;font-size:.95rem}
@@ -538,14 +538,14 @@ const PROJECTS=[
  {t:'Ayra',k:'Themed shoot',c:'',d:'Styled for an Ayra-themed shoot.',imgs:['v/ayra1.webp','v/ayra2.webp']},
  {t:'The Main Girl',k:'Editorial',c:'Shot by The North Photography',d:'A shoot built around one confident main character.',imgs:['v/main3.webp','v/main5.webp','v/main7.webp','v/main2.webp','v/main1.webp'],size:'q'},
  {t:'Retrograde',k:'Editorial',c:'Shot by Foto Chef',d:'A retro-styled street shoot.',imgs:['v/retro4.webp','v/retro1.webp'],size:'q'},
- {t:'Naomi',k:'Brand shoot',c:'Shot by The North Photography',d:'A brand shoot for Naomi.',imgs:['v/nz1.webp','v/nz3.webp'],size:'q'},
+ {t:'Nzomi',k:'Brand shoot',c:'Shot by The North Photography',d:'A brand shoot for Nzomi.',imgs:['v/nz1.webp','v/nz3.webp'],size:'q'},
  {t:'Precious',k:'Birthday shoot',c:'Shot by The North Photography',d:'A birthday shoot for Precious.',imgs:['v/prec1.webp','v/prec2.webp'],size:'q'},
  {t:'Jiire',k:'Styling',c:'',d:'Styling for Jiire.',imgs:['v/jiire2.webp'],size:'q'},
  {t:'Hyda',k:'Editorial',c:'',d:'An editorial for Hyda.',imgs:['v/hyda1.webp'],size:'q'},
  {t:'Alone',k:'Editorial',c:'',d:'A quiet editorial about solitude.',imgs:['v/alone1.webp'],size:'q'},
  {t:'Consumerism',k:'Concept piece',c:'',d:'A visual concept piece on consumerism.',imgs:['v/cons1.webp'],size:'q'}
 ];
-const FILMS=[{src:'v/vid4.mp4',poster:'v/vid4.jpg',t:'Naomi brand shoot'},{img:'v/kaw5.webp',t:'Kawaye details'},{img:'v/finds2.webp',t:'Finds campaign'},{img:'v/conv3.webp',t:'Converse poster'}];
+const FILMS=[{src:'v/vid4.mp4',poster:'v/vid4.jpg',t:'Nzomi brand shoot'},{img:'v/kaw5.webp',t:'Kawaye details'},{img:'v/finds2.webp',t:'Finds campaign'},{img:'v/conv3.webp',t:'Converse poster'}];
 
 /* masthead letters */
 const mast=$('mast');mast.innerHTML=[...'KYDAH'].map((c,i)=>`<span style="animation-delay:${.15+i*.08}s">${c}</span>`).join('');
